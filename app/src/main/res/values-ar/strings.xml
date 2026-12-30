@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EditFastPro</string>
+    <string name="home_subtitle">محرر فيديو بالذكاء الاصطناعي • مونتاج وتصدير محلي على جهازك</string>
+    <string name="new_project">مشروع فيديو جديد</string>
+    <string name="ai_prompt_hint">قول للذكاء الاصطناعي يعمل إيه (مثلاً: قص السكتات، ضيف كابشن أصفر، زووم)...</string>
+    <string name="export_video">تصدير</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EditFastPro</string>
+    <string name="home_subtitle">AI Video Editor • Local &amp; Private</string>
+    <string name="new_project">New Video Project</string>
+    <string name="ai_prompt_hint">Tell AI what to edit (e.g. cut pauses, add yellow captions, zoom)...</string>
+    <string name="export_video">Export</string>
+</resources>
