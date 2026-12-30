@@ -15,6 +15,7 @@ import androidx.media3.effect.Contrast
 import androidx.media3.effect.OverlayEffect
 import androidx.media3.effect.Presentation
 import androidx.media3.effect.RgbFilter
+import androidx.media3.effect.TextureOverlay
 import androidx.media3.effect.ScaleAndRotateTransformation
 import androidx.media3.transformer.Composition
 import androidx.media3.transformer.EditedMediaItem
@@ -71,8 +72,7 @@ class MediaExportEngine(private val context: Context) {
             videoWidth = targetW,
             videoHeight = targetH
         )
-        val overlayEffect = OverlayEffect(ImmutableList.of(burnOverlay))
-
+        val overlayEffect = OverlayEffect(listOf<TextureOverlay>(burnOverlay))
         // 1) Primary video sequence (clips + aspect ratio + smart zoom + GPU RGB LUT + burn-in overlays)
         val videoItems = project.clips.map { clip ->
             val mediaItem = MediaItem.Builder()
